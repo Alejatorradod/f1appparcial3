@@ -1,0 +1,85 @@
+<resources>
+    <string name="app_name">F1App</string>
+
+    <string name="welcome_title">Bienvenido a F1 Store</string>
+    <string name="welcome_subtitle">
+        Esta app está diseñada para el entretenimiento de los fanaticos de la F1
+    </string>
+    <string name="btn_enter">Entrar</string>
+    <string name="menu_principal">Menú Principal</string>
+    <string name="tema_f1">Tema F1</string>
+    <string name="mision_vision">Misión y Visión</string>
+    <string name="quienes_somos">¿Quiénes Somos?</string>
+    <string name="galeria_productos">Galería de Productos</string>
+    <string name="video_promocional">Video Promocional</string>
+    <string name="contactanos">Contáctanos</string>
+    <string name="redes_sociales">Redes Sociales</string>
+    <string name="simulacion">Simulación - Cálculo</string>
+    <string name="salir">Salir</string>
+    <string name="volver">Volver al menú</string>
+    <string name="tema_f1e">Tema Principal - Fórmula 1</string>
+
+    <string name="tema_f1_contenido">
+La Fórmula 1 es la categoría más prestigiosa del automovilismo mundial.
+        Es mucho más que velocidad: es tecnología, estrategia y pasión. Nuestra aplicación F1 Hub busca acercar a los aficionados a todo lo relacionado con el mundo de la F1, ofreciendo información sobre escuderías, pilotos, productos oficiales y eventos. Con un diseño intuitivo y secciones interactivas, el usuario podrá explorar la esencia de la Fórmula 1 de manera fácil y entretenida, conectándose con la experiencia única que ofrece este deporte de élite.
+</string>
+    <string name="quienes_somos_titulo">¿Quiénes Somos?</string>
+
+    <string name="mision_vision_titulo">Misión, Visión y Actividad</string>
+
+    <string name="mision_titulo">Misión</string>
+    <string name="mision_texto">Nuestra misión es ofrecer productos de calidad que generen valor y satisfacción a nuestros clientes.</string>
+
+    <string name="vision_titulo">Visión</string>
+    <string name="vision_texto">Nuestra visión es posicionarnos como líderes en el mercado mediante innovación y excelencia.</string>
+
+    <string name="actividad_titulo">Actividad de la Empresa</string>
+    <string name="actividad_texto">La empresa se dedica a la distribución y comercialización de Productos de la f1.</string>
+
+    <!-- Pantalla Quién Soy -->
+    <string name="quien_soy_titulo">¿Quién Soy?</string>
+    <string name="mi_nombre">Mónica Torrado</string>
+    <string name="mi_rol">Rol: Desarrollo, diseño y documentación del proyecto</string>
+
+    <string name="mi_descripcion">
+        Soy la creadora del proyecto F1App. Desarrollé la interfaz, la navegación, los contenidos informativos y toda la estructura funcional de la aplicación.
+    </string>
+    <string name="mi_foto_description">Foto de perfil</string>
+    <string name="galeria_titulo">Galería de Productos</string>
+    <string name="imagen_producto">Imagen del equipo o producto</string>
+    <string name="producto_camisa">Camisa oficial</string>
+    <string name="producto_gorra">Gorra oficial</string>
+    <string name="descripcion_camisa">Camisa original del equipo.</string>
+    <string name="descripcion_gorra">Gorra oficial con logo bordado.</string>
+    <string name="video_promocional_title">Video Promocional</string>
+
+    <string name="contactanos_title">Contáctanos</string>
+    <string name="email_label">Correo electrónico:</string>
+    <string name="email_value">mtorrado2@udi.edu.co</string>
+    <string name="telefono_label">Teléfono:</string>
+    <string name="telefono_value">+57 3222787737</string>
+    <string name="direccion_label">Dirección:</string>
+    <string name="direccion_value">Calle F1 #123, bga, colombia</string>
+
+    <string name="redes_title">Redes Sociales</string>
+    <string name="facebook_url">https://www.facebook.com/equipof1</string>
+    <string name="twitter_url">https://twitter.com/equipof1</string>
+    <string name="instagram_url">https://www.instagram.com/equipof1</string>
+
+    <string name="simulacion_title">Simulación de Producto</string>
+    <string name="precio_label">Precio del producto:</string>
+    <string name="cantidad_label">Cantidad:</string>
+    <string name="calcular_btn">Calcular Total</string>
+    <string name="resultado_label">Resultado:</string>
+    <!-- Tema base de la app -->
+    <style name="Theme.F1App" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/purple_700</item>
+    </style>
+
+    </resources>
+
+
+

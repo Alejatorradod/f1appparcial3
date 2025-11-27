@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Botón para volver al menú -->
+        <ImageButton
+            android:id="@+id/btnMenu"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@android:color/transparent"
+            android:src="@android:drawable/ic_menu_revert"
+            android:contentDescription="@string/volver" />
+
+
+        <!-- Imagen principal del tema -->
+        <ImageView
+            android:id="@+id/imgTema"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/redbull"
+            android:layout_marginTop="10dp" />
+
+        <!-- Título -->
+        <TextView
+            android:id="@+id/txtTituloTema"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/tema_f1"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp" />
+
+        <!-- Contenido del tema -->
+        <TextView
+            android:id="@+id/txtContenidoTema"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/tema_f1_contenido"
+            android:textSize="16sp"
+            android:lineSpacingExtra="4dp"
+            android:paddingBottom="16dp" />
+
+    </LinearLayout>
+
+</ScrollView>

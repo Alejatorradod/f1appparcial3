@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.f1app">
+
+    <!-- Permisos necesarios -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.F1App">
+
+        <!-- Pantalla de Presentación / Bienvenida -->
+        <activity android:name=".BienvenidaActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Login -->
+        <activity android:name=".LoginActivity" android:exported="true" />
+
+        <!-- Registro de usuarios -->
+        <activity android:name=".RegistroActivity" android:exported="true" />
+
+        <!-- Menú Principal -->
+        <activity android:name=".MainMenuActivity" android:exported="true" />
+
+        <!-- Tema Principal -->
+        <activity android:name=".TemaF1Activity" android:exported="true" />
+
+        <!-- Misión, Visión y Actividad de la Empresa -->
+        <activity android:name=".MisionVisionActivity" android:exported="true" />
+
+        <!-- ¿Quiénes Somos? -->
+        <activity android:name=".QuienesSomosActivity" android:exported="true" />
+
+        <!-- Galería de Productos y Ofertas -->
+        <activity android:name=".GaleriaActivity" android:exported="true" />
+
+        <!-- Video Promocional -->
+        <activity android:name=".VideoActivity" android:exported="true" />
+
+        <!-- Contáctanos -->
+        <activity android:name=".ContactoActivity" android:exported="true" />
+
+        <!-- Ventana de Redes Sociales -->
+        <activity android:name=".RedesActivity" android:exported="true" />
+
+        <!-- Ventana de Cálculo de la simulación de un producto -->
+        <activity android:name=".SimulacionActivity" android:exported="true" />
+
+        <!-- Botón de Navegación (si tiene Activity propia) -->
+        <!-- <activity android:name=".BotonNavegacionActivity" android:exported="true" /> -->
+
+    </application>
+
+</manifest>
